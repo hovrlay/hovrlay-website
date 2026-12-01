@@ -24,19 +24,9 @@ const PaymentSuccess = () => {
           animation: draw-stroke 0.45s ease-out 0.25s forwards;
         }
 
-        .status-spinner {
-          animation: spin 0.8s linear infinite;
-        }
-
         @keyframes draw-stroke {
           to {
             stroke-dashoffset: 0;
-          }
-        }
-
-        @keyframes spin {
-          to {
-            transform: rotate(360deg);
           }
         }
       `}</style>
@@ -54,13 +44,9 @@ const PaymentSuccess = () => {
             Your Call Credits have been added to your account.
           </p>
 
-          <div className="mx-auto mb-7 inline-flex items-center gap-2 rounded-full border border-border/70 bg-muted px-4 py-2 text-sm text-muted-foreground">
-            <span
-              className="status-spinner h-3.5 w-3.5 rounded-full border border-muted-foreground/30 border-t-muted-foreground"
-              aria-hidden="true"
-            />
-            <span>Opening Hovrlay...</span>
-          </div>
+          <p className="text-sm sm:text-base text-muted-foreground mb-7">
+            You can now close this window and return to Hovrlay.
+          </p>
         </div>
       </div>
     </div>
